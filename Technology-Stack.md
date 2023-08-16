@@ -1,6 +1,4 @@
-# Hardware
-
-# Software
+# Software/Technology Stack
 Our software stack has 4 main components:
 1.  The Eyes: are functional modules that detect desired objects in the arena. They consist of an nVidia Jetson Nano Board with camera modules, connected to the local network. Their software stack is as follows:
     * docker: A background object detector server is running as a docker container (from roboflow)
@@ -11,3 +9,13 @@ Our software stack has 4 main components:
 
 The map of the final architecture is as follows:
 ![CoBe_tech_stack drawio](https://user-images.githubusercontent.com/38374698/233620419-a8863cd0-b56a-4736-9964-2fe17ce8f5a5.png)
+
+# Hardware
+1. Eyes are implemented on nVidia boards. Dependning on the desired latency it can be a jetson nano or the newer orin nano (not yet implemented). Depending on the type of the developer board, the package contains different board-specific vision submodules as roboflow server versions must also match.
+2. The master node is a PC with (specs of PC) handling 2-4 projectors mapped by Resolume. The simulation runs separately on this computer in a docker container and the results (fish positions) are visualized and boosted (by overlaying moving microswarms) by a custom-written Unity module. Connection to the eyes (nVidia boards) are established via the local network through Pyro5. 
+3. List of all Hardware elements are:
+    * nVidia Boards, cases, cooling systems, camera modules, cables
+    * physical scaffolding designed by TUBS holding all structural elements
+    * master PC
+    * network elements, router, LAN cables, etc.
+    * projectors (2-4 pcs) 
