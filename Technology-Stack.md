@@ -18,4 +18,10 @@ The map of the final architecture is as follows:
     * physical scaffolding designed by TUBS holding all structural elements
     * master PC
     * network elements, router, LAN cables, etc.
-    * projectors (2-4 pcs) 
+    * projectors (2-4 pcs)
+
+# Jetson/Orin Nanos and Roboflow
+Object detection runs in dedicated docker containers provided by roboflow on either Jetson Nanos (4GB version) or the newer Orin Nanos (8GB version). Although most of the code are similar on these and they don't require many changes, there are some curcial differences.
+1. The docker containers use different backends. On the Orin boards they use TRT backend, which means that upon first inference the model needs to be built on the board that can take up to 12 minutes. Because of this, the container (and the mdoel inside) needs to be initialized before normal usage, otherwise it will block you for this amount of time during the demonstration.
+2. On Orin boards installing the roboflow python package (`pip install roboflow`) will give you version mismatch errors first. The solution is to manually install the required versions of python packages via pip before proceeding to install roboflow.
+3. OpenCV-python: installing the roboflow package installs `opencv-python` and `opencv-python-headless` from pip as prerequisites. These on the other hand do not support gstreamer pipelines and opencv comes already ready-built with the orin boards via JetPack. So we need to uninstall these newly installed versions by `pip uninstall opencv-python opencv-python-headless`.
