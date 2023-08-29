@@ -4,7 +4,7 @@ According to the placement of the eyes and the used camera modules, they "see" a
 1. Be sure that all eyes are on, reachable and have eyeservers started.
 2. On the master PC open a new terminal and use the command: `cobe-master-check-crop-zoom --eye_id=<ID of eye as in network.settings>`. 
 3. If the eye is not reachable you will get a message accordingly.
-4. If the eye is reachable the crop/zoom checker tool will start. You can check the field of view by pressing `SPACE` and see the collected image from the eye in `cobe/data/calibration_images`.
+4. If the eye is reachable the crop/zoom checker tool will start. You can check the field of view by pressing `SPACE` and see the collected image from the eye in `cobe/data/calibration_images` or pressing the `DOWN` arrow to open the current field of view in a new window.
 5. If the arena is placed correctly in the square image (the whole arena is visible) you can proceed to camera calibration. If not, follow the following guide to set the crop/zoom of the camera.
 
 # Set the Crop/zoom of the camera
