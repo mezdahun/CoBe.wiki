@@ -5,7 +5,7 @@ In order to get detections from the nVidia boards they
 4.  A Pyro5 eye-server has to started on them so that they accept commands from the master PC and can send back detections
 
 # 1.) Turning on the eyes
-Turn off and on the power cord to which the nanos are connected. The power cord should be turned off long enough so that the power supply the nanos are connected with to the power cord turns off as well (green light goes off slowly). When the nano is turned on properly (and has a fan, e.g. for newer ORIN boards) you will hear the fan from nearby. After waiting ca. 30 seconds you will see a blinking green line around the LAN cable port. Be sure that all nVidia boards are turned on.
+Turn off and on the power cord to which the nanos are connected. The power cord should be turned off long enough so that the power supply the nanos are connected with to the power cord turns off as well (green light goes off slowly). Otherwise the nano will not recognize the reset and will not turn on automatically when replugged. When the nano is turned on properly (and has a fan, e.g. for newer ORIN boards) you will hear the fan from nearby. After waiting ca. 30 seconds you will see a blinking green line around the LAN cable port. Be sure that all nVidia boards are turned on.
 
 # 2.) nVidia boards on the network
 nVidia boards should be connected with a LAN cable to the same local router as the master PC is connected. The nVidia boards need access to the internet when they download the object detection model weights from roboflow.
