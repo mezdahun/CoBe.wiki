@@ -1,7 +1,4 @@
-# Projectors
-Before moving off to Resolume for the mapping, the projectors must first be set up correctly.
-
-## Physical Alignment
+# Physical Alignment
 Each projector along the truss is relatively immobile, all the adjustments are done with the mirrors themselves. The area covered by a given projector should include some overlap across the arena center boundary, but only as much as would be necessary as the further the projection, the more intense the visual distortion becomes.
 
 Some things to consider:
@@ -10,7 +7,7 @@ Some things to consider:
   * With Resolume we can bring the projection area of a given projector back to the correct square dimensioning, but what we’re effectively doing is cutting off pixels from the sides, NOT making them denser.
   * Every time we make an adjustment in Resolume to constrain a boundary, we are **losing** resolution since the video feed stays the same but we just constrain it to display across fewer pixels.
 
-### Corners
+## Corners
 The corners of a given projector’s projection area should be:
 As close to the outer pillars as possible
 Cross the midline of the arena 
@@ -20,7 +17,7 @@ Corners will almost certainly be cut during the mapping process (in which only o
 
 Essentially, in this physical alignment phase, wherever the area is covered by a projector, there is flexibility. We are creating the canvas upon which to narrow down during the mapping process.
 
-## Internal Status
+# Internal Status
 Once physically mapped out, one needs to verify the internal display IDs of the projectors and the main screen, and rotate all projectors’ orientations such that they face a single unified direction. For example, have the Windows bottom bar for each projector be on the side of the screen closest to the desk. On Windows, this operation (and the following operations of this sub-section) can be performed be navigating to the “Display Settings” menu (right click on the desktop and the option should be presented)
 
 It then also makes things simpler to arrange the display mappings internally such that they are as close to the real set up as possible. That is to say, for example, that when moving the mouse from the close projector away towards the center, that when crossing the far limit of said projector, the mouse next appears at the close limit of the far projector (and same for left to right).
