@@ -51,12 +51,12 @@ When clicking on a point while “Edit Points” is active, the coordinate pixel
 ## Physical Mapping
 This phase is the longest phase, and the most detailed. The entire phase is conducted from the “Edit Points” menu of the Output Transform tab. The steps are as follows:
 
-### Step 1. Map a 90-Degree Angle
+### 1. Map a 90-Degree Angle
 This is by far one of the most important steps. With a corner as close to 90-degrees as you can make it, you will save yourself a lot of spot-corrections later. 
 
 Choose a root projector - I usually choose the closest - and get the bottom edge of said projector to line up straight. I usually use a reference for this, like a line on the floor. Choose a second projector - I usually choose the left since it’s closer to the desk - and bring its bottom edge into perpendicular alignment with the root projector to form the first corner. As per the previous point on cutting corners, don’t feel the need to double-cover the corner. Perform the same alignment exercise with the right projector, followed by the far projector. It is not so important for the arena to be square as it is to have right angles at its corners (a rectangular arena is perfectly fine).
 
-### Step 2.  Align Center Lines
+### 2.  Align Center Lines
 The next step is to align the center lines of all the projectors. I usually do this by introducing a rule: the center line of each given projector represents the “true” line for that side of the arena. That is to say, the center line of the “Close” projector is the line that the left and right projectors need to be aligned to.
 
 Regardless as to the method chosen, once finished, **save your progress**. Save & Close the advanced window, and close Resolume (and choose save on closing).
@@ -70,29 +70,29 @@ This method was attempted during the workshop session and produced excessive war
 Original method description:
 _As an alternative, an idea I’ve just thought of (but have not tested): one can fix the center point by creating a subdivision along the axis that runs to the arena centerpoint. In doing so, the center point will not move when adjusting the corners of a given projector to another projector’s center line._
 
-### Step 3.  Align Centers
+### 3.  Align Centers
 In this step, the user aligns the center point of the arena as projected by each projector. I usually do this by choosing a reference projector’s center, and then aligning all the other projectors to that reference. This would incorporate some error, but having the mapping map the exact center doesn’t bear much weight if the error is minor.
 
 If the method used in the last step was to fix the center line, then choosing a reference projector would not be reliable since the center point would, like the centerline, not have moved while adjusting the bounds. Instead an arbitrary point would need to be selected for the arena center and all projectors mapped to that point.
 
 When finished, **save again**.
 
-### Step 4.  Choose the Dependent Complement (DC)
+### 4.  Choose the Dependent Complement (DC)
 The dependent complement refers to the projector pair that will bear the entire warping burden, conforming to the arena projected by the independent complement. I usually select the close and far complement.
 
-### Step 5.  Align the Independent Complement (IC) Seam
+### 5.  Align the Independent Complement (IC) Seam
 ** **A note on alignment:** The mapper should only ever concern themselves with the mapping point itself and not with interstitial zones between mapping points. If these zones need to be addressed, add more mapping points. Once placed, mapping points are only manually alterable, unlike interstitial points which will move when adjacent points are changed. Finding a golden middle in an early mapping stage between a mapping point and interstitial zone will effectively “lock” a mapping point out of synch, whereas that interstitial zone may later be corrected during the mapping process and void this initial compromise.
 
 The only mapping to be done for the IC is along its seam to make sure that the lines meet up nicely. If the lines along the seam are irregular, then no amount of mapping with the DC will create a uniform image.
 
-### Step 6.  DC Perpendicular Alignment
+### 6.  DC Perpendicular Alignment
 Begin aligning the DC with increasing granularity in the direction perpendicular to the DC’s seam axis.
 
 The procedure for doing so is to subsequently add subdivisions (I usually stop at 3), mapping the new division lines each time. Note that in this phase the mapper should only concern themselves with the alignment at the points themselves (which are at the extremities), not with the middle of the projection area - these middle points will be handled in the next phase.
 
 As always, **save** when finished.
 
-### Step 7.  DC Parallel Alignment
+### 7.  DC Parallel Alignment
 Begin aligning DC with increasing granularity in the direction parallel to the DC’s seam axis.
 
 The procedure is the same as with the perpendicular alignment, though I usually stop at 2 subdivisions in this direction. The addition of each subdivision in this orientation creates many more adjustment points as there are already many perpendicular subdivision lines to intersect with. Every time a subdivision is added, pass over all new points one at a time and adjust the mapping.
